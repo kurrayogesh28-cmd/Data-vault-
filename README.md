@@ -2,7 +2,7 @@
 
 A tiny in-memory database engine for the command line, written in C++17.
 
-**Status:** Week 1 of 4 — records, a table, and basic commands.
+ records, a table, and basic commands.
 
 ## Build & Run
 
