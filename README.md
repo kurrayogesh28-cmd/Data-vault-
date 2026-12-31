@@ -1,6 +1,6 @@
 # DataVault
 
-A tiny in-memory database engine for the command line, written in C++17.
+A tiny in-memory database engine for the command line, written in C++
 
  records, a table, and basic commands.
 
